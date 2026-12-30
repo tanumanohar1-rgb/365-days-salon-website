@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>365 Days Salon | Luxury Hair, Makeup, Skin &amp; Grooming Studio</title>
+  <meta name="description" content="365 Days Salon — Your Beauty, Our Everyday Passion. Luxury haircuts, balayage, hair spa, smoothening, bridal &amp; party makeup, facials, manicure, pedicure and grooming services." />
+  <meta name="keywords" content="365 Days Salon, luxury salon, bridal makeup, hair spa, hair coloring, smoothening, facial, manicure, pedicure, grooming" />
+  <meta property="og:title" content="365 Days Salon — Your Beauty, Our Everyday Passion." />
+  <meta property="og:description" content="Look Beautiful. Feel Confident. Every Day. Book your luxury hair, makeup, skincare, or grooming appointment today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/images/hero-salon.jpg" />
+  <meta name="theme-color" content="#0f0e0d" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/admin.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "365 Days Salon",
+    "description": "Your Beauty, Our Everyday Passion. Luxury hair, makeup, skincare, nail care, and grooming studio.",
+    "url": "http://127.0.0.1:3650/",
+    "telephone": "+91 98201 36500",
+    "email": "hello@365dayssalon.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Suite 204, Rose Gold Plaza, MG Road, Bandra West",
+      "addressLocality": "Mumbai",
+      "postalCode": "400050",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Sa 10:00-20:30", "Su 11:00-19:00"],
+    "priceRange": "₹₹–₹₹₹"
+  }
+  </script>
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="365 Days Salon Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="rgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E7C2B7"/>
+              <stop offset="50%" stop-color="#C78B7B"/>
+              <stop offset="100%" stop-color="#F0D4CA"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="28" stroke="url(#rgGrad)" stroke-width="1.6"/>
+          <circle cx="32" cy="32" r="23" stroke="url(#rgGrad)" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.7"/>
+          <path d="M32 13L34.4 20.6L42 23L34.4 25.4L32 33L29.6 25.4L22 23L29.6 20.6L32 13Z" fill="url(#rgGrad)" opacity="0.95"/>
+          <text x="32" y="45" text-anchor="middle" fill="#F5EFE6" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="700" letter-spacing="1.5">365</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name" data-bind="brandUpper">365 DAYS</span>
+          <span class="brand-sub">Salon</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#account" class="nav-admin-link" id="navAccountBtn" data-open-auth="login" title="Sign In, Create Account or Admin Login">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span id="navAccountLabel">Account</span>
+        </a>
+        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile Menu">
+      <div class="mobile-drawer-head">
+        <span class="brand-name" style="color:var(--rose-light);font-size:1.3rem;">365 Days Salon</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Our Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Customer Reviews</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <div class="mobile-drawer-foot">
+        <a href="#booking" class="btn btn-primary btn-block mobile-cta">Book Your Appointment</a>
+        <a href="#account" class="btn btn-outline-light btn-block" data-open-auth="login">Account / Admin Login</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="/images/hero-salon.jpg" alt="365 Days Salon luxury interior with arched rose gold mirrors and black velvet styling chairs" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <span data-bind="tagline">Your Beauty, Our Everyday Passion.</span>
+          </div>
+          <h1 class="hero-title" id="heroHeading">Look Beautiful. Feel <em>Confident.</em> Every Day.</h1>
+          <p class="hero-desc" id="heroSubtext">
+            Step into a sanctuary of modern elegance where master stylists, bespoke skincare, and luminous artistry come together to celebrate your radiance — every single day of the year.
+          </p>
+          <div class="hero-buttons">
+            <a href="#booking" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Book Your Appointment
+            </a>
+            <a href="#services" class="btn btn-outline-light">
+              Explore Our Services
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-stats-wrap">
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">365</span>
+            <span class="stat-label">Days of Dedicated Beauty</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" id="statServiceCount">12+</span>
+            <span class="stat-label">Signature Salon Services</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">4.9★</span>
+            <span class="stat-label">Average Client Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Hygienic &amp; Certified Products</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Us Section -->
+    <section class="section section-white" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-frame">
+              <img src="/images/about-interior.jpg" alt="Warm beige and rose gold luxury consultation lounge at 365 Days Salon" loading="lazy" />
+            </div>
+            <div class="about-accent-card">
+              <div class="about-accent-num">10+</div>
+              <p>Years of collective master styling, bridal artistry, and luxury skincare excellence.</p>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <span class="eyebrow">About Our Sanctuary</span>
+            <h2 class="section-title">Welcome to <em>365 Days Salon</em></h2>
+            <p>
+              At <strong>365 Days Salon</strong>, we believe self-care should never be reserved only for special occasions. Our full-service beauty, haircare, and grooming sanctuary blends refined artistry with warm hospitality to help every guest look luminous and feel effortlessly confident.
+            </p>
+            <p>
+              Whether you are visiting for a signature blowout, a transformative balayage, soothing botanical skincare, sharp modern grooming, or your unforgettable bridal day, our specialists tailor every ritual around your unique style, comfort, and glow.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <div>
+                  <h4>Professional &amp; Friendly Staff</h4>
+                  <span>Certified artists who listen attentively and make you feel at home.</span>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7-6.3-4.6L5.7 21 8 14 2 9.4h7.6z"/></svg>
+                </div>
+                <div>
+                  <h4>Premium Beauty Products</h4>
+                  <span>Curated ammonia-free colors, botanical serums &amp; global luxury brands.</span>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <div>
+                  <h4>Hygienic Environment</h4>
+                  <span>Hospital-grade tool sanitization, fresh linens &amp; spotless private suites.</span>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <div>
+                  <h4>Personalized Beauty Services</h4>
+                  <span>Every cut, tone, facial, and look is customized just for you.</span>
+                </div>
+              </div>
+
+              <div class="pillar-card full-span">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                </div>
+                <div>
+                  <h4>Customer Satisfaction First</h4>
+                  <span>Unhurried consultations, transparent pricing, and a joyful luxury experience that brings our guests back month after month.</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="#booking" class="btn btn-dark">Reserve Your Visit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Services Section -->
+    <section class="section section-beige" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Signature Menu</span>
+          <h2 class="section-title">Our Curated <em>Services</em></h2>
+          <p class="section-lead">
+            From precision cuts and mirror-shine hair treatments to bridal glam and radiant skincare — explore rituals designed to elevate every day.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="serviceFilters" role="tablist" aria-label="Filter services by category"></div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+
+        <div class="services-cta">
+          <button type="button" class="btn btn-dark" id="toggleAllServicesBtn">
+            View All Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Pricing Section -->
+    <section class="section section-white" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Transparent Luxury</span>
+          <h2 class="section-title">Salon <em>Price List</em></h2>
+          <p class="section-lead">
+            Clear starting prices across all treatments. Final quotes are confirmed during your complimentary consultation based on hair length or customization.
+          </p>
+        </div>
+
+        <div class="pricing-menu-wrap reveal">
+          <div class="pricing-grid" id="pricingGrid"></div>
+          <div class="pricing-footnote">
+            <span data-bind="bookingNote">Complimentary consultation included with every appointment. Cancel or reschedule up to 4 hours prior.</span>
+            <a href="#booking" class="btn btn-primary btn-sm">Book an Appointment</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Gallery Section -->
+    <section class="section section-beige" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Visual Portfolio</span>
+          <h2 class="section-title">Inside Our <em>Gallery</em></h2>
+          <p class="section-lead">
+            Discover our serene studio interiors, effortless hair transformations, radiant bridal artistry, and signature beauty treatments.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="galleryFilters" role="tablist" aria-label="Filter gallery by category"></div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Booking Appointment Section -->
+    <section class="section section-dark" id="booking">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="booking-info reveal">
+            <span class="eyebrow">Reservations</span>
+            <h2>Book Your <em>Appointment</em></h2>
+            <p>
+              Secure your preferred stylist, date, and time in under a minute. Every booking request is stored immediately and confirmed promptly by our concierge team.
+            </p>
+
+            <div class="booking-highlights">
+              <div class="booking-hl">
+                <div class="booking-hl-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <strong>Opening Hours</strong>
+                  <span data-bind="hoursWeekday">Mon – Sat: 10:00 AM – 8:30 PM</span><br/>
+                  <span data-bind="hoursWeekend">Sunday: 11:00 AM – 7:00 PM</span>
+                </div>
+              </div>
+
+              <div class="booking-hl">
+                <div class="booking-hl-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong>Need Immediate Assistance?</strong>
+                  <span>Call us on <a data-bind-href="tel" data-bind="phone" style="color:var(--rose-light);">+91 98201 36500</a> or chat via WhatsApp.</span>
+                </div>
+              </div>
+
+              <div class="booking-hl">
+                <div class="booking-hl-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <div>
+                  <strong>No Prepayment Required</strong>
+                  <span>Reserve online with zero deposit. Pay comfortably at the salon after your service.</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-whatsapp" data-whatsapp-link="true" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.85-9.87 9.85zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+              Book via WhatsApp
+            </a>
+          </div>
+
+          <div class="booking-card reveal">
+            <div id="bookingFormWrap">
+              <h3>Appointment Request</h3>
+              <p class="form-sub">Fill in your details below and we will confirm your slot shortly.</p>
+
+              <form id="bookingForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="custName">Customer Name *</label>
+                    <input type="text" id="custName" name="name" placeholder="e.g. Priya Sharma" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="custPhone">Mobile Number *</label>
+                    <input type="tel" id="custPhone" name="phone" placeholder="+91 98XXX XXXXX" required />
+                  </div>
+                  <div class="form-group full">
+                    <label for="custEmail">Email Address *</label>
+                    <input type="email" id="custEmail" name="email" placeholder="you@example.com" required />
+                  </div>
+                  <div class="form-group full">
+                    <label for="custService">Select Service *</label>
+                    <select id="custService" name="service" required>
+                      <option value="">Choose a service...</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="custDate">Preferred Date *</label>
+                    <input type="date" id="custDate" name="date" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="custTime">Preferred Time *</label>
+                    <select id="custTime" name="time" required>
+                      <option value="">Select time slot...</option>
+                      <option>10:00 AM</option>
+                      <option>10:30 AM</option>
+                      <option>11:00 AM</option>
+                      <option>11:30 AM</option>
+                      <option>12:00 PM</option>
+                      <option>12:30 PM</option>
+                      <option>01:30 PM</option>
+                      <option>02:00 PM</option>
+                      <option>02:30 PM</option>
+                      <option>03:00 PM</option>
+                      <option>03:30 PM</option>
+                      <option>04:00 PM</option>
+                      <option>04:30 PM</option>
+                      <option>05:00 PM</option>
+                      <option>05:30 PM</option>
+                      <option>06:00 PM</option>
+                      <option>06:30 PM</option>
+                      <option>07:00 PM</option>
+                      <option>07:30 PM</option>
+                    </select>
+                  </div>
+                  <div class="form-group full">
+                    <label for="custMessage">Additional Message (Optional)</label>
+                    <textarea id="custMessage" name="message" placeholder="Tell us about your hair length, inspiration, event date, or any special requests..."></textarea>
+                  </div>
+                </div>
+
+                <div class="form-error" id="bookingError" role="alert"></div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-block" id="bookingSubmitBtn">
+                    Book Appointment
+                  </button>
+                </div>
+                <p class="form-note">By booking, you agree to receive a confirmation message regarding your appointment.</p>
+              </form>
+            </div>
+
+            <div class="booking-confirmation" id="bookingConfirmation" aria-live="polite">
+              <div class="confirm-icon">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3>Booking Request Received!</h3>
+              <p class="form-sub">Thank you for choosing 365 Days Salon. Our team will confirm your appointment shortly.</p>
+              <div class="confirm-code" id="confirmCode">365-0000</div>
+              <div class="confirm-summary" id="confirmSummary"></div>
+              <div class="confirm-actions">
+                <a href="#" id="confirmWhatsAppBtn" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+                <button type="button" class="btn btn-outline-dark btn-sm" id="bookAnotherBtn">Book Another Appointment</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Customer Reviews Section -->
+    <section class="section section-beige" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Client Love</span>
+          <h2 class="section-title">What Our <em>Guests Say</em></h2>
+          <p class="section-lead">
+            Stories of glow, confidence, and calm shared by the wonderful clients who make 365 Days Salon feel like home.
+          </p>
+          <div class="reviews-summary">
+            <span class="score" id="avgRatingValue">5.0</span>
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span id="reviewCountLabel" style="font-size:0.84rem;color:var(--text-muted);">Based on verified client reviews</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+
+        <div class="reviews-cta">
+          <button type="button" class="btn btn-outline-dark" id="openReviewModalBtn">Share Your Experience</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Us Section -->
+    <section class="section section-white" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2 class="section-title">Get In <em>Touch</em></h2>
+          <p class="section-lead">
+            Drop by our sanctuary for a complimentary consultation, call our front desk, or send a quick message on WhatsApp or Instagram.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <h4>Salon Address</h4>
+                <p data-bind="address">Suite 204, Rose Gold Plaza, MG Road, Bandra West, Mumbai 400050</p>
+              </div>
+
+              <div class="contact-card">
+                <div class="icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <h4>Contact Number</h4>
+                <p><a data-bind-href="tel" data-bind="phone">+91 98201 36500</a></p>
+              </div>
+
+              <div class="contact-card">
+                <div class="icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <h4>Email Address</h4>
+                <p><a data-bind-href="mailto" data-bind="email">hello@365dayssalon.com</a></p>
+              </div>
+
+              <div class="contact-card">
+                <div class="icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <h4>Opening Hours</h4>
+                <p><span data-bind="hoursWeekday">Mon – Sat: 10:00 AM – 8:30 PM</span><br/><span data-bind="hoursWeekend">Sunday: 11:00 AM – 7:00 PM</span></p>
+              </div>
+            </div>
+
+            <div class="contact-cta-row">
+              <a href="#" class="btn btn-whatsapp" data-whatsapp-link="true" target="_blank" rel="noopener">
+                WhatsApp Us
+              </a>
+              <a href="#" class="btn btn-dark" data-bind-href="instagram" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <span data-bind="instagramHandle">@365dayssalon</span>
+              </a>
+              <a href="#" class="btn btn-outline-dark" data-bind-href="mapLink" target="_blank" rel="noopener">
+                Get Directions
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap reveal">
+            <iframe
+              id="googleMapFrame"
+              title="365 Days Salon Location Map"
+              src="https://www.google.com/maps?q=Bandra+West+Mumbai&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#home" class="brand-logo" aria-label="365 Days Salon">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="32" r="28" stroke="#E7C2B7" stroke-width="1.6"/>
+              <path d="M32 13L34.4 20.6L42 23L34.4 25.4L32 33L29.6 25.4L22 23L29.6 20.6L32 13Z" fill="#E7C2B7"/>
+              <text x="32" y="45" text-anchor="middle" fill="#F5EFE6" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="700" letter-spacing="1.5">365</text>
+            </svg>
+            <div class="brand-text">
+              <span class="brand-name" data-bind="brandUpper">365 DAYS</span>
+              <span class="brand-sub">Salon</span>
+            </div>
+          </a>
+          <p data-bind="tagline">Your Beauty, Our Everyday Passion.</p>
+          <div class="social-row">
+            <a href="#" class="social-btn" data-bind-href="instagram" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-btn" data-bind-href="facebook" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" data-whatsapp-link="true" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.85-9.87 9.85zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#booking">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Signature Services</h4>
+          <ul class="footer-links" id="footerServicesList"></ul>
+        </div>
+
+        <div>
+          <h4>Contact Details</h4>
+          <ul class="footer-contact-list">
+            <li data-bind="address">Suite 204, Rose Gold Plaza, MG Road, Bandra West, Mumbai 400050</li>
+            <li><a data-bind-href="tel" data-bind="phone">+91 98201 36500</a></li>
+            <li><a data-bind-href="mailto" data-bind="email">hello@365dayssalon.com</a></li>
+            <li data-bind="hoursWeekday">Mon – Sat: 10:00 AM – 8:30 PM</li>
+            <li data-bind="hoursWeekend">Sunday: 11:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> <strong data-bind="brandName">365 Days Salon</strong>. All rights reserved.</span>
+        <span>Crafted with elegance &bull; <a href="#account" data-open-auth="login">My Account</a> &bull; <a href="#admin" data-open-auth="admin">Admin Login</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Appointment Button -->
+  <a href="#" class="whatsapp-fab" data-whatsapp-link="true" target="_blank" rel="noopener" aria-label="Book appointment on WhatsApp">
+    <span class="fab-tooltip">Book on WhatsApp</span>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 0 0 5.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.98c0 5.44-4.43 9.85-9.87 9.85zm5.41-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <!-- Service Detail Modal -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+      <button type="button" class="modal-close" data-close-modal="serviceModal" aria-label="Close service details">&times;</button>
+      <img src="" alt="" class="service-modal-img" id="serviceModalImg" />
+      <div class="service-modal-body">
+        <div class="service-modal-meta">
+          <span class="meta-pill" id="serviceModalCat">Hair</span>
+          <span class="meta-pill dark" id="serviceModalPrice">From ₹800</span>
+          <span class="meta-pill" id="serviceModalDuration">60 mins</span>
+        </div>
+        <h3 id="serviceModalTitle">Service Name</h3>
+        <p id="serviceModalDesc"></p>
+        <button type="button" class="btn btn-primary btn-block" id="serviceModalBookBtn">Book This Service</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
+    <div class="lightbox-content" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button type="button" class="modal-close" data-close-modal="lightboxModal" aria-label="Close preview">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&lsaquo;</button>
+      <img src="" alt="" id="lightboxImg" />
+      <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&rsaquo;</button>
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Submission Modal -->
+  <div class="modal-backdrop" id="reviewModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+      <button type="button" class="modal-close" data-close-modal="reviewModal" aria-label="Close review form">&times;</button>
+      <div class="review-modal-body">
+        <h3 id="reviewModalTitle">Share Your Experience</h3>
+        <p style="color:var(--text-muted);font-size:0.88rem;margin:0 0 18px;">We love hearing about your visit to 365 Days Salon.</p>
+        <form id="reviewForm">
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="revName">Your Name *</label>
+            <input type="text" id="revName" required placeholder="e.g. Ananya D." />
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label for="revService">Service Visited For</label>
+            <select id="revService"></select>
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label>Your Rating</label>
+            <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Rating">
+              <button type="button" data-star="1" class="active">★</button>
+              <button type="button" data-star="2" class="active">★</button>
+              <button type="button" data-star="3" class="active">★</button>
+              <button type="button" data-star="4" class="active">★</button>
+              <button type="button" data-star="5" class="active">★</button>
+            </div>
+          </div>
+          <div class="form-group" style="margin-bottom:18px;">
+            <label for="revComment">Your Feedback *</label>
+            <textarea id="revComment" required placeholder="Tell us what you loved about your experience..."></textarea>
+          </div>
+          <div class="form-error" id="reviewError"></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Review</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Owner Quick Switcher (shown after admin sign-in) -->
+  <button type="button" class="owner-quick-pill" id="ownerQuickPill" data-open-auth="admin" aria-label="Open Admin Studio">
+    <span class="pill-dot"></span>
+    Admin Studio
+  </button>
+
+  <!-- Integrated Unified Account (User Sign In / Create Account) & Admin Studio -->
+  <div id="adminView" aria-hidden="true" role="dialog" aria-label="365 Days Salon Account and Admin Portal">
+    <!-- Unified Auth Screen: User Sign In + User Create Account + Admin Login -->
+    <section class="adm-auth-screen" id="admAuthScreen">
+      <div class="adm-auth-card">
+        <div class="adm-auth-brand">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="28" stroke="#C78B7B" stroke-width="2"/>
+            <path d="M32 13L34.4 20.6L42 23L34.4 25.4L32 33L29.6 25.4L22 23L29.6 20.6L32 13Z" fill="#C78B7B"/>
+            <text x="32" y="45" text-anchor="middle" fill="#1A1715" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="700">365</text>
+          </svg>
+          <div>
+            <h2>365 DAYS</h2>
+            <span>Salon Portal</span>
+          </div>
+        </div>
+
+        <div class="adm-auth-tabs" role="tablist" aria-label="Account options">
+          <button type="button" class="adm-auth-tab active" role="tab" data-auth-tab="login">Sign In</button>
+          <button type="button" class="adm-auth-tab" role="tab" data-auth-tab="register">Create Account</button>
+          <button type="button" class="adm-auth-tab" role="tab" data-auth-tab="admin">Admin Login</button>
+        </div>
+
+        <!-- Tab 1: Customer Sign In -->
+        <div class="adm-auth-panel active" id="authPanel-login">
+          <h3>Welcome Back</h3>
+          <p class="adm-auth-sub">Sign in to view your appointments, track booking status, and book faster.</p>
+          <form id="userLoginForm" autocomplete="on">
+            <div class="adm-form-group" style="margin-bottom:14px;">
+              <label for="userLoginEmail">Email Address</label>
+              <input type="email" id="userLoginEmail" required placeholder="you@example.com" />
+            </div>
+            <div class="adm-form-group" style="margin-bottom:16px;">
+              <label for="userLoginPass">Password</label>
+              <input type="password" id="userLoginPass" required placeholder="Enter your password" />
+            </div>
+            <div class="adm-form-error" id="userLoginError"></div>
+            <button type="submit" class="adm-btn adm-btn-primary adm-btn-block" id="userLoginBtn" style="margin-top:12px;">Sign In</button>
+          </form>
+          <div class="adm-auth-divider">
+            <span>New to 365 Days Salon?</span>
+            <button type="button" class="adm-auth-link-btn" data-switch-auth="register">Create an account</button>
+          </div>
+        </div>
+
+        <!-- Tab 2: Customer Create Account -->
+        <div class="adm-auth-panel" id="authPanel-register">
+          <h3>Create Account</h3>
+          <p class="adm-auth-sub">Join 365 Days Salon for effortless bookings and appointment tracking.</p>
+          <form id="userRegisterForm" autocomplete="on">
+            <div class="adm-form-grid">
+              <div class="adm-form-group full">
+                <label for="regName">Full Name *</label>
+                <input type="text" id="regName" required placeholder="e.g. Priya Sharma" />
+              </div>
+              <div class="adm-form-group">
+                <label for="regPhone">Mobile Number *</label>
+                <input type="tel" id="regPhone" required placeholder="+91 98XXX XXXXX" />
+              </div>
+              <div class="adm-form-group">
+                <label for="regEmail">Email Address *</label>
+                <input type="email" id="regEmail" required placeholder="you@example.com" />
+              </div>
+              <div class="adm-form-group">
+                <label for="regPass">Password *</label>
+                <input type="password" id="regPass" minlength="6" required placeholder="Min. 6 characters" />
+              </div>
+              <div class="adm-form-group">
+                <label for="regConfirm">Confirm Password *</label>
+                <input type="password" id="regConfirm" minlength="6" required placeholder="Re-enter password" />
+              </div>
+            </div>
+            <div class="adm-form-error" id="userRegError"></div>
+            <button type="submit" class="adm-btn adm-btn-primary adm-btn-block" id="userRegBtn" style="margin-top:14px;">Create My Account</button>
+          </form>
+          <div class="adm-auth-divider">
+            <span>Already have an account?</span>
+            <button type="button" class="adm-auth-link-btn" data-switch-auth="login">Sign in</button>
+          </div>
+        </div>
+
+        <!-- Tab 3: Owner Admin Login -->
+        <div class="adm-auth-panel" id="authPanel-admin">
+          <h3>Admin Login</h3>
+          <p class="adm-auth-sub">Salon owner sign in to manage bookings, services, prices, gallery, and settings.</p>
+          <form id="admLoginForm" autocomplete="off">
+            <div class="adm-form-group" style="margin-bottom:14px;">
+              <label for="admLoginUser">Admin Username</label>
+              <input type="text" id="admLoginUser" required placeholder="admin" value="admin" />
+            </div>
+            <div class="adm-form-group" style="margin-bottom:18px;">
+              <label for="admLoginPass">Admin Password</label>
+              <input type="password" id="admLoginPass" required placeholder="Enter admin password" />
+            </div>
+            <div class="adm-form-error" id="admLoginError"></div>
+            <button type="submit" class="adm-btn adm-btn-dark adm-btn-block" id="admLoginBtn" style="margin-top:14px;">Sign In as Admin</button>
+          </form>
+        </div>
+
+        <div class="adm-auth-notice" id="admFileModeNotice" style="display:none;">
+          <strong>Server not running.</strong> Double-click <code>Start 365 Days Salon.bat</code> and open <code>http://127.0.0.1:3650/</code> to sign in or create an account.
+        </div>
+
+        <button type="button" class="adm-auth-back" data-close-admin="true">&larr; Back to 365 Days Salon Website</button>
+      </div>
+    </section>
+
+    <!-- Authenticated Customer Account Portal -->
+    <section class="adm-user-portal" id="admUserPortal">
+      <div class="adm-user-wrap">
+        <div class="adm-user-header">
+          <div>
+            <h2 id="userPortalGreeting">Hello, Guest</h2>
+            <p id="userPortalEmail">guest@example.com</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="button" class="adm-btn adm-btn-primary adm-btn-sm" id="userBookNowBtn">Book New Appointment</button>
+            <button type="button" class="adm-btn adm-btn-outline adm-btn-sm" data-close-admin="true">&larr; Back to Website</button>
+            <button type="button" class="adm-btn adm-btn-danger adm-btn-sm" id="userLogoutBtn">Sign Out</button>
+          </div>
+        </div>
+
+        <div class="adm-panel">
+          <div class="adm-panel-head">
+            <h3>My Appointments</h3>
+            <button type="button" class="adm-btn adm-btn-outline adm-btn-sm" id="userRefreshApptsBtn">Refresh</button>
+          </div>
+          <div class="adm-panel-body">
+            <div class="adm-appt-list" id="userApptsList"></div>
+          </div>
+        </div>
+
+        <div class="adm-panel">
+          <div class="adm-panel-head"><h3>My Profile Details</h3></div>
+          <div class="adm-panel-body">
+            <form id="userProfileForm">
+              <div class="adm-form-grid">
+                <div class="adm-form-group">
+                  <label for="profName">Full Name</label>
+                  <input type="text" id="profName" required />
+                </div>
+                <div class="adm-form-group">
+                  <label for="profPhone">Mobile Number</label>
+                  <input type="tel" id="profPhone" required />
+                </div>
+                <div class="adm-form-group full">
+                  <label for="profEmail">Email Address</label>
+                  <input type="email" id="profEmail" disabled />
+                </div>
+              </div>
+              <div class="adm-form-error" id="userProfError"></div>
+              <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+                <button type="submit" class="adm-btn adm-btn-dark">Save Profile</button>
+                <button type="button" class="adm-auth-link-btn" id="switchToAdminFromUserBtn">Are you the salon owner? Admin Login &rarr;</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authenticated Admin Shell -->
+    <div class="adm-shell" id="admShell">
+      <aside class="adm-sidebar" id="admSidebar">
+        <div class="adm-sidebar-brand">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="32" cy="32" r="28" stroke="#E7C2B7" stroke-width="2"/>
+            <path d="M32 13L34.4 20.6L42 23L34.4 25.4L32 33L29.6 25.4L22 23L29.6 20.6L32 13Z" fill="#E7C2B7"/>
+            <text x="32" y="45" text-anchor="middle" fill="#F5EFE6" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="700">365</text>
+          </svg>
+          <div>
+            <strong>365 DAYS</strong>
+            <small>Admin Studio</small>
+          </div>
+        </div>
+
+        <nav class="adm-sidebar-nav" aria-label="Admin Navigation">
+          <button type="button" class="adm-nav-item active" data-adm-tab="overview">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+              Overview
+            </span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="appointments">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Appointments
+            </span>
+            <span class="adm-nav-badge" id="admBadgePending">0</span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="customers">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              Customers
+            </span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="services">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7-6.3-4.6L5.7 21 8 14 2 9.4h7.6z"/></svg>
+              Services &amp; Prices
+            </span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="gallery">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              Gallery
+            </span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="reviews">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              Reviews
+            </span>
+          </button>
+          <button type="button" class="adm-nav-item" data-adm-tab="settings">
+            <span class="adm-nav-item-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              Settings &amp; Contact
+            </span>
+          </button>
+        </nav>
+
+        <div class="adm-sidebar-foot">
+          <button type="button" data-close-admin="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5"/><polyline points="12 19 5 12 12 5"/></svg>
+            Back to Live Website
+          </button>
+          <button type="button" id="admLogoutBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            Sign Out
+          </button>
+        </div>
+      </aside>
+
+      <div class="adm-main-area">
+        <header class="adm-topbar">
+          <div class="adm-topbar-left">
+            <button type="button" class="adm-mobile-menu-btn" id="admMobileMenuBtn" aria-label="Open menu">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            </button>
+            <h2 id="admPageTitle">Overview</h2>
+          </div>
+          <div class="adm-topbar-right">
+            <button type="button" class="adm-btn adm-btn-outline adm-btn-sm" id="admRefreshBtn">Refresh</button>
+            <button type="button" class="adm-btn adm-btn-dark adm-btn-sm" data-close-admin="true">&larr; View Website</button>
+            <span class="adm-user-label" style="font-size:0.84rem;color:var(--adm-text-muted);" id="admUserLabel">admin</span>
+          </div>
+        </header>
+
+        <div class="adm-content">
+          <div class="adm-security-banner" id="admDefaultPassBanner">
+            <span><strong>Security Reminder:</strong> You are using the default admin password. Update it under Settings &amp; Contact.</span>
+            <button type="button" class="adm-btn adm-btn-dark adm-btn-sm" id="admGoToSecurityBtn">Change Password</button>
+          </div>
+
+          <section class="adm-tab-panel active" id="adm-tab-overview">
+            <div class="adm-stats-grid">
+              <div class="adm-kpi-card dark">
+                <div class="adm-kpi-label">Pending Requests</div>
+                <div class="adm-kpi-value" id="admKpiPending">0</div>
+                <div class="adm-kpi-sub">Awaiting confirmation</div>
+              </div>
+              <div class="adm-kpi-card">
+                <div class="adm-kpi-label">Total Appointments</div>
+                <div class="adm-kpi-value" id="admKpiTotalAppts">0</div>
+                <div class="adm-kpi-sub" id="admKpiConfirmedSub">0 confirmed</div>
+              </div>
+              <div class="adm-kpi-card">
+                <div class="adm-kpi-label">Customers</div>
+                <div class="adm-kpi-value" id="admKpiCustomers">0</div>
+                <div class="adm-kpi-sub">Unique guest profiles</div>
+              </div>
+              <div class="adm-kpi-card">
+                <div class="adm-kpi-label">Est. Booked Revenue</div>
+                <div class="adm-kpi-value" id="admKpiRevenue">₹0</div>
+                <div class="adm-kpi-sub">Confirmed &amp; completed</div>
+              </div>
+            </div>
+
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Recent Appointment Requests</h3>
+                <button type="button" class="adm-btn adm-btn-primary adm-btn-sm" data-adm-goto-tab="appointments">Manage All Bookings</button>
+              </div>
+              <div class="adm-table-wrap">
+                <table>
+                  <thead><tr><th>Code</th><th>Customer</th><th>Service</th><th>Date &amp; Time</th><th>Status</th><th>Quick Action</th></tr></thead>
+                  <tbody id="admRecentApptsBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-appointments">
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Customer Appointments</h3>
+                <div class="adm-toolbar">
+                  <input type="search" class="adm-search-input" id="admApptSearch" placeholder="Search name, code, service..." />
+                  <select class="adm-filter-select" id="admApptStatusFilter">
+                    <option value="all">All Statuses</option>
+                    <option value="pending">Pending</option>
+                    <option value="confirmed">Confirmed</option>
+                    <option value="completed">Completed</option>
+                    <option value="rejected">Rejected</option>
+                  </select>
+                </div>
+              </div>
+              <div class="adm-table-wrap">
+                <table>
+                  <thead><tr><th>Code</th><th>Customer Details</th><th>Service</th><th>Preferred Slot</th><th>Message / Notes</th><th>Status</th><th>Actions</th></tr></thead>
+                  <tbody id="admApptsTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-customers">
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Customer Directory</h3>
+                <input type="search" class="adm-search-input" id="admCustomerSearch" placeholder="Search name, phone, email..." />
+              </div>
+              <div class="adm-table-wrap">
+                <table>
+                  <thead><tr><th>Customer Name</th><th>Phone</th><th>Email</th><th>Total Bookings</th><th>Services Booked</th><th>Last Visit Date</th><th>Est. Value</th></tr></thead>
+                  <tbody id="admCustomersTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-services">
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Services &amp; Editable Price List</h3>
+                <button type="button" class="adm-btn adm-btn-primary adm-btn-sm" id="admAddServiceBtn">+ Add New Service</button>
+              </div>
+              <div class="adm-table-wrap">
+                <table>
+                  <thead><tr><th>Image</th><th>Service Name</th><th>Category</th><th>Price</th><th>Duration</th><th>Display</th><th>Actions</th></tr></thead>
+                  <tbody id="admServicesTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-gallery">
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Salon Photo Gallery</h3>
+                <button type="button" class="adm-btn adm-btn-primary adm-btn-sm" id="admAddGalleryBtn">+ Add Gallery Image</button>
+              </div>
+              <div class="adm-panel-body">
+                <div class="adm-gallery-grid" id="admGalleryGrid"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-reviews">
+            <div class="adm-panel">
+              <div class="adm-panel-head">
+                <h3>Customer Testimonials</h3>
+                <button type="button" class="adm-btn adm-btn-primary adm-btn-sm" id="admAddReviewBtn">+ Add Review</button>
+              </div>
+              <div class="adm-table-wrap">
+                <table>
+                  <thead><tr><th>Customer</th><th>Service</th><th>Rating</th><th>Feedback</th><th>Visibility</th><th>Actions</th></tr></thead>
+                  <tbody id="admReviewsTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </section>
+
+          <section class="adm-tab-panel" id="adm-tab-settings">
+            <div class="adm-panel">
+              <div class="adm-panel-head"><h3>Salon Contact Information &amp; Brand Settings</h3></div>
+              <div class="adm-panel-body">
+                <form id="admSettingsForm">
+                  <div class="adm-form-grid">
+                    <div class="adm-form-group"><label for="admSetBrandName">Brand Name</label><input type="text" id="admSetBrandName" /></div>
+                    <div class="adm-form-group"><label for="admSetCurrency">Currency Symbol</label><input type="text" id="admSetCurrency" maxlength="5" placeholder="₹" /></div>
+                    <div class="adm-form-group full"><label for="admSetTagline">Tagline</label><input type="text" id="admSetTagline" /></div>
+                    <div class="adm-form-group full"><label for="admSetHeroHeading">Hero Headline</label><input type="text" id="admSetHeroHeading" /></div>
+                    <div class="adm-form-group full"><label for="admSetHeroSubtext">Hero Description</label><textarea id="admSetHeroSubtext"></textarea></div>
+                    <div class="adm-form-group full"><label for="admSetAddress">Salon Address</label><input type="text" id="admSetAddress" /></div>
+                    <div class="adm-form-group"><label for="admSetPhone">Contact Phone Number</label><input type="text" id="admSetPhone" /></div>
+                    <div class="adm-form-group"><label for="admSetWhatsapp">WhatsApp Number (digits + country code)</label><input type="text" id="admSetWhatsapp" /></div>
+                    <div class="adm-form-group"><label for="admSetEmail">Email Address</label><input type="email" id="admSetEmail" /></div>
+                    <div class="adm-form-group"><label for="admSetIgHandle">Instagram Handle</label><input type="text" id="admSetIgHandle" /></div>
+                    <div class="adm-form-group"><label for="admSetInstagram">Instagram URL</label><input type="url" id="admSetInstagram" /></div>
+                    <div class="adm-form-group"><label for="admSetFacebook">Facebook URL</label><input type="url" id="admSetFacebook" /></div>
+                    <div class="adm-form-group"><label for="admSetHoursWeekday">Weekday Opening Hours</label><input type="text" id="admSetHoursWeekday" /></div>
+                    <div class="adm-form-group"><label for="admSetHoursWeekend">Weekend Opening Hours</label><input type="text" id="admSetHoursWeekend" /></div>
+                    <div class="adm-form-group full"><label for="admSetMapEmbed">Google Maps Embed URL</label><input type="url" id="admSetMapEmbed" /></div>
+                    <div class="adm-form-group full"><label for="admSetMapLink">Google Maps Directions Link</label><input type="url" id="admSetMapLink" /></div>
+                    <div class="adm-form-group full"><label for="admSetBookingNote">Pricing / Booking Footnote</label><input type="text" id="admSetBookingNote" /></div>
+                  </div>
+                  <div style="margin-top:20px;"><button type="submit" class="adm-btn adm-btn-primary">Save Contact &amp; Site Settings</button></div>
+                </form>
+              </div>
+            </div>
+
+            <div class="adm-panel">
+              <div class="adm-panel-head"><h3>Admin Password &amp; Security</h3></div>
+              <div class="adm-panel-body">
+                <form id="admPasswordForm" style="max-width:460px;">
+                  <div class="adm-form-group" style="margin-bottom:14px;"><label for="admPwCurrent">Current Password</label><input type="password" id="admPwCurrent" required /></div>
+                  <div class="adm-form-group" style="margin-bottom:14px;"><label for="admPwNew">New Password (min. 8 characters)</label><input type="password" id="admPwNew" minlength="8" required /></div>
+                  <div class="adm-form-group" style="margin-bottom:16px;"><label for="admPwConfirm">Confirm New Password</label><input type="password" id="admPwConfirm" minlength="8" required /></div>
+                  <div class="adm-form-error" id="admPwError"></div>
+                  <button type="submit" class="adm-btn adm-btn-dark" style="margin-top:10px;">Update Admin Password</button>
+                </form>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Modals -->
+    <div class="adm-modal-backdrop" id="admServiceModal">
+      <div class="adm-modal-card">
+        <div class="adm-modal-head"><h3 id="admSvcModalTitle">Add Service</h3><button type="button" class="adm-modal-close-btn" data-adm-close-modal="admServiceModal">&times;</button></div>
+        <form id="admServiceForm">
+          <input type="hidden" id="admSvcId" />
+          <div class="adm-form-grid">
+            <div class="adm-form-group"><label for="admSvcName">Service Name *</label><input type="text" id="admSvcName" required /></div>
+            <div class="adm-form-group"><label for="admSvcCategory">Category *</label><select id="admSvcCategory"><option>Hair</option><option>Skin</option><option>Makeup</option><option>Nails &amp; Care</option><option>Grooming</option><option>Bridal</option></select></div>
+            <div class="adm-form-group"><label for="admSvcPrice">Price *</label><input type="number" id="admSvcPrice" min="0" step="1" required /></div>
+            <div class="adm-form-group"><label for="admSvcPrefix">Price Prefix</label><input type="text" id="admSvcPrefix" value="From " /></div>
+            <div class="adm-form-group"><label for="admSvcDuration">Duration</label><input type="text" id="admSvcDuration" placeholder="60 mins" /></div>
+            <div class="adm-form-group"><label for="admSvcImage">Image URL</label><input type="text" id="admSvcImage" placeholder="/images/service-haircut.jpg" /></div>
+            <div class="adm-form-group full"><label for="admSvcImageFile">Or Upload Photo (PNG/JPG/WEBP, max 5 MB)</label><input type="file" id="admSvcImageFile" accept="image/png,image/jpeg,image/webp" /></div>
+            <div class="adm-form-group full"><label for="admSvcDesc">Description</label><textarea id="admSvcDesc"></textarea></div>
+            <div class="adm-form-group full adm-checkbox-row"><label><input type="checkbox" id="admSvcFeatured" /> Featured on homepage</label><label><input type="checkbox" id="admSvcActive" checked /> Visible on website</label></div>
+          </div>
+          <div class="adm-form-error" id="admSvcError"></div>
+          <div class="adm-modal-foot"><button type="button" class="adm-btn adm-btn-outline" data-adm-close-modal="admServiceModal">Cancel</button><button type="submit" class="adm-btn adm-btn-primary">Save Service</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="adm-modal-backdrop" id="admGalleryModal">
+      <div class="adm-modal-card">
+        <div class="adm-modal-head"><h3>Add Gallery Image</h3><button type="button" class="adm-modal-close-btn" data-adm-close-modal="admGalleryModal">&times;</button></div>
+        <form id="admGalleryForm">
+          <div class="adm-form-grid">
+            <div class="adm-form-group"><label for="admGalTitle">Title *</label><input type="text" id="admGalTitle" required /></div>
+            <div class="adm-form-group"><label for="admGalCategory">Category</label><select id="admGalCategory"><option>Salon Interior</option><option>Hair Transformations</option><option>Makeup Looks</option><option>Hair Styling</option><option>Beauty Treatments</option></select></div>
+            <div class="adm-form-group full"><label for="admGalCaption">Caption</label><input type="text" id="admGalCaption" /></div>
+            <div class="adm-form-group full"><label for="admGalUrl">Image URL</label><input type="text" id="admGalUrl" placeholder="https://... or /images/..." /></div>
+            <div class="adm-form-group full"><label for="admGalFile">Or Upload Photo (PNG/JPG/WEBP, max 5 MB)</label><div class="adm-upload-dropzone"><input type="file" id="admGalFile" accept="image/png,image/jpeg,image/webp" /><div id="admGalPreview"></div></div></div>
+          </div>
+          <div class="adm-form-error" id="admGalError"></div>
+          <div class="adm-modal-foot"><button type="button" class="adm-btn adm-btn-outline" data-adm-close-modal="admGalleryModal">Cancel</button><button type="submit" class="adm-btn adm-btn-primary" id="admGalSaveBtn">Add to Gallery</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="adm-modal-backdrop" id="admReviewModal">
+      <div class="adm-modal-card">
+        <div class="adm-modal-head"><h3>Add Customer Review</h3><button type="button" class="adm-modal-close-btn" data-adm-close-modal="admReviewModal">&times;</button></div>
+        <form id="admReviewForm">
+          <div class="adm-form-grid">
+            <div class="adm-form-group"><label for="admRName">Customer Name *</label><input type="text" id="admRName" required /></div>
+            <div class="adm-form-group"><label for="admRService">Service</label><input type="text" id="admRService" placeholder="Bridal Makeup" /></div>
+            <div class="adm-form-group"><label for="admRRating">Rating</label><select id="admRRating"><option value="5">5 Stars</option><option value="4">4 Stars</option><option value="3">3 Stars</option><option value="2">2 Stars</option><option value="1">1 Star</option></select></div>
+            <div class="adm-form-group full"><label for="admRComment">Feedback *</label><textarea id="admRComment" required></textarea></div>
+          </div>
+          <div class="adm-form-error" id="admRevError"></div>
+          <div class="adm-modal-foot"><button type="button" class="adm-btn adm-btn-outline" data-adm-close-modal="admReviewModal">Cancel</button><button type="submit" class="adm-btn adm-btn-primary">Save Review</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="adm-modal-backdrop" id="admNotesModal">
+      <div class="adm-modal-card">
+        <div class="adm-modal-head"><h3>Appointment Notes</h3><button type="button" class="adm-modal-close-btn" data-adm-close-modal="admNotesModal">&times;</button></div>
+        <form id="admNotesForm">
+          <input type="hidden" id="admNoteApptId" />
+          <div class="adm-form-group"><label for="admNoteText">Internal Note (Stylist assignment, follow-up, etc.)</label><textarea id="admNoteText"></textarea></div>
+          <div class="adm-modal-foot"><button type="button" class="adm-btn adm-btn-outline" data-adm-close-modal="admNotesModal">Cancel</button><button type="submit" class="adm-btn adm-btn-primary">Save Note</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Local file:// preview notice -->
+  <div class="local-mode-banner" id="localModeBanner">
+    Preview Mode: Run <strong>Start 365 Days Salon.bat</strong> to enable live database storage, booking persistence, and the secure Admin Dashboard.
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/seed-data.js"></script>
+  <script src="/js/main.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
